@@ -2,6 +2,7 @@
 // Created by Beercan on 24/02/2022.
 //
 
+#include <algorithm>
 #include <iostream>
 #include "raylib.h"
 #include "Level.h"
